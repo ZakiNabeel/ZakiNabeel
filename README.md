@@ -18,8 +18,8 @@ I build software first and add AI where it earns its place: REST backends, data 
 | Project | What it does | Stack |
 |---|---|---|
 | 🧭 **[TURN-Mapper](https://github.com/ZakiNabeel/Turn-Mapper)** (Final Year Project) | Turns floor plans (image, PDF, DXF, SVG) into a routable indoor navigation graph. U-Net reaches 0.65 mIoU; valid output on 14/14 real campus floors. | Python, PyTorch, OpenCV |
-| 🎬 **Lumen** | Understands live and recorded video: Whisper for speech, OCR for slides, a provider-agnostic LLM layer for summaries. | FastAPI, Next.js, Whisper |
-| 🥗 **MealMesh** | One safe meal plan for a household with mixed allergies and diets. A deterministic validator enforces every allergen rule. Built because my mother has a gluten allergy. | Python, PostgreSQL |
+| 🎬 **[Lumen](https://github.com/ZakiNabeel/AI-System-for-Live-and-Recorded-Online-Video-Understanding-and-Summarization)** | Understands live and recorded video: Whisper for speech, OCR for slides, a provider-agnostic LLM layer for summaries. | FastAPI, Next.js, Whisper |
+| 🥗 **[MealMesh](https://github.com/ZakiNabeel/MealMesh)** ([live](https://meal-mesh-five.vercel.app)) | One weekly meal plan and grocery list for a household with mixed diets and allergies. A constraint engine merges every member's needs, and a deterministic safety pass checks every meal. Built because my mother has a gluten allergy. | TypeScript, Expo / React Native, Supabase |
 | ⚡ **[KLT Tracker on GPU](https://github.com/ZakiNabeel/KLT-Feature-Tracking-Algorithm-Accelaration-on-GPUs)** | Ported a serial vision pipeline to CUDA: **6.22x speedup** on 4K input. | CUDA C |
 | 🛢️ **[ORM Drilling App](https://github.com/ZakiNabeel/ORM-Drilling-Application---OGDCL)** | Full-stack app built during my OGDCL internship; cut manual workflow time by 30%. | REST APIs, SQL Server |
 
